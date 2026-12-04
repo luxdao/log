@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"strings"
 
-	logger "github.com/luxfi/log"
+	logger "lux.network/log"
 )
 
 // Level wraps logger.Level to provide additional methods.

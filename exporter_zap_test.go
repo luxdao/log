@@ -66,7 +66,7 @@ func TestMsgTypeIsStable(t *testing.T) {
 	}
 }
 
-// The envelope must carry the type in the flags high byte, the way luxfi/zap
+// The envelope must carry the type in the flags high byte, the way lux.network/zap
 // frames it and the receiver reads it back.
 func TestEncodeLogBatchTagsTheEnvelope(t *testing.T) {
 	wire, err := encodeLogBatch([]byte(`{"records":[]}`))

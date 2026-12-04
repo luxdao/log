@@ -3,7 +3,7 @@
 
 // ZAP-native log exporter — the third wire beside traces and metrics.
 //
-// Records serialize to JSON inside a luxfi/zap envelope and ship over TCP to a
+// Records serialize to JSON inside a lux.network/zap envelope and ship over TCP to a
 // ZAP-aware o11y collector (hanzo/o11y/pkg/zaplogreceiver). Zero
 // google.golang.org/protobuf, zero OTLP, zero gRPC.
 //
@@ -26,15 +26,15 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/zap"
+	"lux.network/zap"
 	otellog "go.opentelemetry.io/otel/log"
 	sdklog "go.opentelemetry.io/otel/sdk/log"
 )
 
 // MsgLogBatch is the ZAP MsgType that carries a LogBatch payload.
 //
-// Stable wire ID on the ZAP bus, append-only: 1 is spans (luxfi/trace) and 2 is
-// metrics (luxfi/metric), so logs take 3. Renumbering breaks every deployed
+// Stable wire ID on the ZAP bus, append-only: 1 is spans (lux.network/trace) and 2 is
+// metrics (lux.network/metric), so logs take 3. Renumbering breaks every deployed
 // collector in lockstep.
 const MsgLogBatch uint16 = 3
 
@@ -260,7 +260,7 @@ func valueAny(v otellog.Value) any {
 
 // encodeLogBatch wraps a JSON payload in a ZAP envelope tagged MsgLogBatch.
 //
-// The MsgType goes in the upper 8 bits of the ZAP flags field — luxfi/zap's own
+// The MsgType goes in the upper 8 bits of the ZAP flags field — lux.network/zap's own
 // layout, and the receiver reads it back out of the same bits.
 func encodeLogBatch(payload []byte) ([]byte, error) {
 	b := zap.NewBuilder(len(payload) + 128)

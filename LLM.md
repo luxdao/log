@@ -1,7 +1,7 @@
 # Hanzo Log
 
 ## Overview
-Go module: github.com/luxfi/log
+Go module: lux.network/log
 
 ## Tech Stack
 - **Language**: Go

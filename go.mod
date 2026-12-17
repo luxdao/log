@@ -1,14 +1,14 @@
-module github.com/luxfi/log
+module lux.network/log
 
 go 1.27.1
 
 require (
-	github.com/luxfi/zap v1.2.6
-	github.com/mattn/go-colorable v0.1.14
-	github.com/mattn/go-isatty v0.0.21
+	github.com/mattn/go-colorable v0.1.15
+	github.com/mattn/go-isatty v0.0.22
 	go.opentelemetry.io/otel/log v0.20.0
 	go.opentelemetry.io/otel/sdk/log v0.20.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
+	lux.network/zap v1.2.12
 )
 
 require (
@@ -19,9 +19,6 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grandcat/zeroconf v1.0.0 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/crypto v1.20.2 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/otel v1.44.0 // indirect
@@ -34,4 +31,7 @@ require (
 	golang.org/x/sync v0.20.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/tools v0.45.0 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/crypto v1.20.14 // indirect
+	lux.network/mdns v0.2.2 // indirect
 )

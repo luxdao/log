@@ -26,7 +26,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/zap"
+	"lux.network/zap"
 	otellog "go.opentelemetry.io/otel/log"
 	sdklog "go.opentelemetry.io/otel/sdk/log"
 )

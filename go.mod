@@ -8,7 +8,7 @@ require (
 	go.opentelemetry.io/otel/log v0.20.0
 	go.opentelemetry.io/otel/sdk/log v0.20.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
-	lux.network/zap v1.2.12
+	lux.network/zap v1.2.13
 )
 
 require (
@@ -32,6 +32,6 @@ require (
 	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/tools v0.45.0 // indirect
 	lux.network/accel v1.3.4 // indirect
-	lux.network/crypto v1.20.14 // indirect
+	lux.network/crypto v1.20.17 // indirect
 	lux.network/mdns v0.2.2 // indirect
 )
